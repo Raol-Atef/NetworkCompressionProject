@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CompressionClient/CompressionClient.csproj" />
+  <Project Path="CompressionServer/CompressionServer.csproj" />
+</Solution>
